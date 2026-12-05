@@ -1170,7 +1170,7 @@ const MixedSimilarCircleStage = ({ problem, onAnswerSubmit, onWrongAnswer, onReq
           position: 'fixed', left: '50%', top: '50%', transform: 'translate(-50%, -50%)',
           zIndex: 5001, pointerEvents: 'none', textAlign: 'center',
           padding: '14px 32px', border: '6px solid #fff', background: '#000',
-          color: '#4ade80', fontSize: '22px', fontWeight: 700, whiteSpace: 'nowrap',
+          color: '#4ade80', fontSize: '22px', fontWeight: 700, whiteSpace: 'nowrap', fontFamily: '"Press Start 2P", monospace',
           animation: 'perfectFlash 2.2s ease-in-out forwards',
         }}>
           <style>{`
@@ -3282,7 +3282,7 @@ const ButterflyCircleStage = ({ problem, onAnswerSubmit, onWrongAnswer, onReques
               position: 'fixed', left: '50%', top: '50%', transform: 'translate(-50%, -50%)',
               zIndex: 5001, pointerEvents: 'none', textAlign: 'center',
               padding: '14px 32px', border: '6px solid #fff', background: '#000',
-              color: '#4ade80', fontSize: '22px', fontWeight: 700, whiteSpace: 'nowrap',
+              color: '#4ade80', fontSize: '22px', fontWeight: 700, whiteSpace: 'nowrap', fontFamily: '"Press Start 2P", monospace',
               animation: 'perfectFlash 2.2s ease-in-out forwards',
             }}>
               <style>{`
